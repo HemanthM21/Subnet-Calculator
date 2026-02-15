@@ -245,4 +245,3 @@ Contributions are welcome! Feel free to:
 
 ---
 Made with ❤️ by Hemanth M
-```
